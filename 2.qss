@@ -1,0 +1,98 @@
+/* 全局窗口 */
+QWidget {
+    background-color: #2B213A;
+    color: #F8E8C0;
+}
+
+/* 按钮 */
+QPushButton {
+    background-color: #6C5B7B;
+    color: #F8E8C0;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 14px;
+}
+
+QPushButton:hover {
+    background-color: #8C7AA9;
+}
+
+QPushButton:pressed {
+    background-color: #554468;
+}
+
+/* 输入框 QLineEdit */
+QLineEdit {
+    background-color: #3D2F4D;
+    color: #F8E8C0;
+    border: 1px solid #6C5B7B;
+    border-radius: 6px;
+    padding: 4px 8px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #E6B89C;
+}
+
+/* 文本浏览框 QTextEdit / QPlainTextEdit */
+QTextEdit, QPlainTextEdit {
+    background-color: #322544;
+    color: #F8E8C0;
+    border: 1px solid #6C5B7B;
+    border-radius: 6px;
+}
+
+/* 标签 QLabel */
+QLabel {
+    color: #F8E8C0;
+    background: transparent;
+}
+
+/* 组框 QGroupBox */
+QGroupBox {
+    color: #F8E8C0;
+    border: 1px solid #6C5B7B;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 8px;
+    background-color: #2B213A;
+}
+
+/* 滚动条 */
+QScrollBar:vertical {
+    background-color: #3D2F4D;
+    width: 10px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #6C5B7B;
+    border-radius: 5px;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+/* 复选框 */
+QCheckBox {
+    color: #F8E8C0;
+}
+
+QCheckBox::indicator {
+    background-color: #3D2F4D;
+    border: 1px solid #6C5B7B;
+    border-radius: 3px;
+    width: 14px;
+    height: 14px;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #E6B89C;
+}
